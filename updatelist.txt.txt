@@ -1,0 +1,2 @@
+mycardgame 2025-08-19
+mycardgame_plugin.zip https://dunkthetall3-lang.github.io/mycardgame-plugin/mycardgame_plugin.zip
